@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Iran-Based Influence Operation Targeting Sub-Saharan Africa"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report lists accounts from an Iran-based operation that posed as local activists in Nigeria, South Africa and other African countries."
 nav_exclude: true
 ---
 
