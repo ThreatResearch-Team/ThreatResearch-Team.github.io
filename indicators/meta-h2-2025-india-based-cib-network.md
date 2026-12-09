@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "India-Based Influence Operation Network Targeting India"
-description: "Meta’s H2 2025 report details a domestic Polish influence operation that used fake personas across the political spectrum to target civic groups."
+description: "Meta’s H2 2025 report details a domestic Indian influence operation that used AI-generated personas and fake accounts to inflate engagement."
 nav_exclude: true
 ---
 
