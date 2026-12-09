@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Israel-Based Influence Operation Targeting France, the UK, Australia, and Africa"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report lists indicators from an Israel-based network that used automated accounts to boost political content in France and other countries."
 nav_exclude: true
 ---
 
