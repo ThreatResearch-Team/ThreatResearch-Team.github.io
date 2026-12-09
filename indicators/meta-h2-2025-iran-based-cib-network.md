@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Updating Attribution of Persistent Iranian Influence Operation to “Endless Mayfly”"
-description: "IOCs from Meta's Adversarial Threat Report H2 2025."
+description: "Meta’s H2 2025 report links Iran’s long-running Endless Mayfly influence operation to the International Union of Virtual Media and shares proxy indicators."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f4401843c80ab952e2150"
 ---
