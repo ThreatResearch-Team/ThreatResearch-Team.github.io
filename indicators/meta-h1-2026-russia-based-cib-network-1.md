@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Russia-Based Influence Operation Network Targeting Sub-Saharan Africa"
-description: "IOCs from Meta's Adversarial Threat Report H1 2026."
+description: "Meta’s H1 2026 report lists URLs tied to a Russia-based operation that posed as grassroots news sources in Angola, Ghana, Kenya and South Africa."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f43f3dee0f63b19bf9d1b"
 ---
