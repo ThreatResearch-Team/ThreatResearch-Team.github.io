@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Russia-Based Influence Operation Targeting Western Audiences"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report lists indicators from a Russia-based influence operation that used a fake think tank to target Western audiences, especially in France."
 nav_exclude: true
 ---
 
