@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "France and Spain-Based Influence Operation Targeting Sub-Saharan Africa"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report details an influence operation based in France and Spain that promoted Russian interests in France and sub-Saharan Africa."
 nav_exclude: true
 ---
 
