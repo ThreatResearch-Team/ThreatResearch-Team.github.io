@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Deep Dive: Dissecting the Kill Chain of an Early-Stage Iranian Influence Operation"
-description: "IOCs from Meta's Adversarial Threat Report H1 2026."
+description: "Meta’s H1 2026 deep dive traces how an Iran-based operation built fake personas to target the U.S. and Iraq and lists accounts linked to the network."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f43dc0d1aad36a6822fe9"
 ---
