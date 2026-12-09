@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Russian Use of Authentic Operators in SSA"
-description: "IOCs from Meta's Adversarial Threat Report H2 2025."
+description: "Meta’s H2 2025 report lists accounts from two campaigns that used local freelancers in sub-Saharan Africa, likely on behalf of Russia-based actors."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f440d17a56dd8566b1001"
 ---
