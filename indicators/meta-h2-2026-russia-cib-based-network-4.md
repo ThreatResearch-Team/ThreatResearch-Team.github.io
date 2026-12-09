@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Deep Dive: Beyond Brute Force—Doppelganger’s Changing Operations"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 deep dive lists indicators from Russia’s Doppelganger campaign and describes how its offshoots changed tactics and targeted Hungary."
 nav_exclude: true
 ---
 
