@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ukraine and Bulgaria-Based Influence Operation Targeting United States, Germany, Italy, the United Kingdom, the Netherlands, France, Belgium, Latvia, Ukraine, and Moldova"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report lists domains and accounts from a Ukraine- and Bulgaria-based network that posed as local news outlets across Europe and the U.S."
 nav_exclude: true
 ---
 
