@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "China-Based Influence Operation Network Targeting Taiwan"
-description: "IOCs from Meta's Adversarial Threat Report H1 2026."
+description: "Meta’s H1 2026 report lists domains and a YouTube account linked to a China-based influence operation targeting Taiwan."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/PASTE_PULSE_ID_HERE"
 ---
