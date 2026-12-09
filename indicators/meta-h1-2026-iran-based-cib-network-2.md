@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Iran-Based Influence Operation Network Targeting Azerbaijan"
-description: "IOCs from Meta's Adversarial Threat Report H1 2026."
+description: "Meta’s H1 2026 report lists domains tied to a multi-year operation targeting Azerbaijan that used fake personas to post on established news pages."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f43e3ba7039d1686a5365"
 ---
