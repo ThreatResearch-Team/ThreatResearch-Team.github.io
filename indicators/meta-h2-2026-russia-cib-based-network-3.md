@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Russia-Based Influence Operation Targeting Hungary"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report lists domains tied to a Russia-based network that impersonated local media and targeted Hungary ahead of its election."
 nav_exclude: true
 ---
 
