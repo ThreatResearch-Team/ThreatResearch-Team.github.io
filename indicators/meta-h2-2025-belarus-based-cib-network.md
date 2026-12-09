@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Belarus, Russia-Based Influence Operation Network Targeting Poland"
-description: "IOCs from Meta's Adversarial Threat Report H2 2025."
+description: "Meta’s H2 2025 report lists indicators from a Belarus-based network with links to Russia that impersonated Poland’s governing Civic Coalition."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f43fc62a4d74fcb84ef47"
 ---
