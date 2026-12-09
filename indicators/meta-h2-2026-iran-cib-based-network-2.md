@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Iran-Based Influence Operation Targeting Azerbaijan"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report lists indicators from an Iran-based influence operation that posed as local news outlets and used AI-generated videos to target Azerbaijan."
 nav_exclude: true
 ---
 
