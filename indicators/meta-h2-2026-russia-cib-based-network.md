@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Russia-Based Influence Operation Targeting Europe, the Middle East, and Africa"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report lists indicators from a Russia-based network that targeted Europe, the Middle East and Africa while posing as local organizations."
 nav_exclude: true
 ---
 
