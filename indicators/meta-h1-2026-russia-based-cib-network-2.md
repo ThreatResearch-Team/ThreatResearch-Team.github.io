@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Russia-Based Influence Operation Network Targeting Eastern Europe"
-description: "IOCs from Meta's Adversarial Threat Report H1 2026."
+description: "Meta’s H1 2026 report details how Moscow-based Ruposters used short videos and local media brands to spread pro-Russian narratives across about 20 countries."
 nav_exclude: true
 ---
 
