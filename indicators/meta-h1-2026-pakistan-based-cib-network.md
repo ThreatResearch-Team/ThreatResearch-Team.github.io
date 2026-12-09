@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Deep Dive: Domestic Pakistani Activity Displaying Wide Use of AI"
-description: "IOCs from Meta's Adversarial Threat Report H1 2026."
+description: "Meta’s H1 2026 deep dive lists indicators from a network linked to Pakistan’s military that used generative AI to promote nationalist messages at home."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f43ebb7c0af6091e56b03"
 ---
