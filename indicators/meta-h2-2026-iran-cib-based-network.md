@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Iran-Based Influence Operation Targeting United States"
-description: "IOCs from Meta's Adversarial Threat Report H2 2026."
+description: "Meta’s H2 2026 report details an Iran-based influence operation that used fake American personas and civic meme accounts to target U.S. audiences."
 nav_exclude: true
 ---
 
