@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Poland-Based Influence Operation Network Targeting Poland"
-description: "IOCs from Meta's Adversarial Threat Report H2 2025."
+description: "Meta’s H2 2025 report details a domestic Polish influence operation that used fake personas across the political spectrum to target civic groups."
 nav_exclude: true
 ---
 
