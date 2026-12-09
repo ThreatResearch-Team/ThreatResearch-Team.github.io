@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Moldova-Based Influence Operation Network Targeting Moldova"
-description: "IOCs from Meta's Adversarial Threat Report H2 2025."
+description: "Meta’s H2 2025 report lists indicators from a Moldova-based operation that used the Voice of Gagauzia brand to promote the Heart of Moldova party."
 nav_exclude: true
 otx_pulse_url: "https://otx.alienvault.com/pulse/6a0f4409f124d4dc619629c8"
 ---
